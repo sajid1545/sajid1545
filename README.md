@@ -81,7 +81,9 @@
   <img width="100%" src="https://yourinsights.vercel.app/api/insight?username=sajid1545&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=false" alt="GitHub Insights" />
 </p>
 
-<!-- - ![snake gif](https://github.com/sajid1545/sajid1545/blob/output/github-contribution-grid-snake.svg) -->
+<p align="center">
+  <img width="100%" src="https://gitshine.com/card/sajid1545?layout=snake" alt="Contribution Snake" />
+</p>
 
 <h2 align="center">Connect with me <img align="middle" src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/handShake.gif' width="50px" height=50px></h2>
 
